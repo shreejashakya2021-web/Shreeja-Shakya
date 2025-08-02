@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .parent{
+            position:relative;
+            height: 300px;
+            width: 300px;
+            background-color:yellow;
+        }
+        .parent .child{
+            background-color: blueviolet;
+            color: antiquewhite;
+            position: absolute;
+            bottom: 0;
+            right: 0;
+        }
+        .parent:hover .child{
+            position: static;
+        }
+    </style>
+</head>
+<body>
+    <div class="parent">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Dignissimos delectus maiores asperiores. Consequatur accusantium quis reprehenderit architecto. Nihil autem vero repellat est! Facilis, cumque possimus quod vero tenetur voluptas labore.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Mollitia soluta perspiciatis blanditiis cumque nisi adipisci esse atque, recusandae, debitis delectus fuga, culpa aspernatur quaerat necessitatibus maxime accusamus. Odio, consequatur quo!Lorem
+        <div class="child">THis is child</div>
+    </div>
+   
+    
+</body>
+</html>

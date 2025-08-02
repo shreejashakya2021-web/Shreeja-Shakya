@@ -1,0 +1,4 @@
+git init
+paste the link from remote repository
+git add.
+git commit -m "your message "

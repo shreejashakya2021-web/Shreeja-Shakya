@@ -1,0 +1,16 @@
+/*selector{
+property:value;
+We call CSS rule for each property value pair.
+property value;
+We seperate/Terminate each rule by a";"
+}*/
+/*Example*/
+
+
+
+
+h1{
+    border:5px solid black;
+    background-color:pink;
+    border-style:dotted;
+}

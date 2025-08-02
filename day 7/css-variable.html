@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Design</title>
+    <style>
+        :root{
+            --primarycolor:green;
+            /*A variable*/
+        }
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        header{
+            background-color: yellow;
+            display: flex;
+            flex-direction: column;
+            padding: 0 7%;
+            margin-bottom: 20px;
+        }
+        header button{
+            background-color: var(--primarycolor);
+        }
+        header img {
+            max-width: 100px;
+        }
+        .news-section{
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+            padding: 0 7%;
+        }
+        .news-section button{
+           background-color: var(--primarycolor);
+
+        }
+        .news-section h3{
+            color: var(--primarycolor);
+        }
+        @media screen and (min-width:768px){
+
+        }
+
+        @media screen and (min-width:992px) {
+            
+    
+        
+        header {
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            background-color: red;
+        }
+        .news-section{
+            grid-template-columns: repeat(4,1fr);
+            gap: 20px;
+        }
+
+    }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/17/e0/ce/85/sunset-beach.jpg?w=1200&h=1200&s=1" alt="">
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About Us</a>
+            <a href="#">Service</a>
+            <a href="#">Our work</a>
+            <a href="#">Gallery</a>
+            <a href="#">Contact Us</a>
+        </nav>
+        <button>Login</button>
+    </header>
+    <main>
+        <section class="news-section">
+            <article>
+                <h3>Article title goes here</h3>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Repellendus quae cupiditate repellat dolorum, pariatur ratione natus aperiam animi ex modi facere voluptate earum nobis impedit. Et incidunt dicta tempore laboriosam!</p>
+          <button>Read More</button>
+            </article>
+
+         <article>
+                <h3>Article title goes here</h3>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Repellendus quae cupiditate repellat dolorum, pariatur ratione natus aperiam animi ex modi facere voluptate earum nobis impedit. Et incidunt dicta tempore laboriosam!</p>
+          <button>Read More</button>
+            </article>
+
+             <article>
+                <h3>Article title goes here</h3>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Repellendus quae cupiditate repellat dolorum, pariatur ratione natus aperiam animi ex modi facere voluptate earum nobis impedit. Et incidunt dicta tempore laboriosam!</p>
+          <button>Read More</button>
+            </article>
+
+             <article>
+                <h3>Article title goes here</h3>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Repellendus quae cupiditate repellat dolorum, pariatur ratione natus aperiam animi ex modi facere voluptate earum nobis impedit. Et incidunt dicta tempore laboriosam!</p>
+          <button>Read More</button>
+            </article>
+             <article>
+                <h3>Article title goes here</h3>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Repellendus quae cupiditate repellat dolorum, pariatur ratione natus aperiam animi ex modi facere voluptate earum nobis impedit. Et incidunt dicta tempore laboriosam!</p>
+          <button>Read More</button>
+            </article>
+             <article>
+                <h3>Article title goes here</h3>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Repellendus quae cupiditate repellat dolorum, pariatur ratione natus aperiam animi ex modi facere voluptate earum nobis impedit. Et incidunt dicta tempore laboriosam!</p>
+          <button>Read More</button>
+            </article>
+        </section>
+    </main>
+    
+</body>
+</html>
